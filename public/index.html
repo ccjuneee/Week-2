@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebPage</title>
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS Reset -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@3.0.0/reset.min.css" />
+    <!-- link external CSS -->
+     <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="#">
+        <img class="logo-icon" src="assets/icons/icon-layout.svg" alt="" aria-hidden="true">
+        <span class="logo-text">Grid</span>
+      </a>
+
+      <!-- Mobile menu button (we'll style + add JS later if needed) -->
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+
+      <!-- Nav -->
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link is-home-active" href="#home">How it works</a></li>
+          <li><a class="nav-link" href="#who">Who we are</a></li>
+          <li><a class="nav-link" href="#what">What we do</a></li>
+          <li><a class="nav-link" href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header CTA -->
+      <a class="btn btn--primary btn--pill header-cta" href="#">Sign In</a>
+    </div>
+  </header>
+
+  <!-- ===================== MAIN ===================== -->
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <!-- Decorative background shapes -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-bg-tilt"></div>
+        <div class="hero-bg-dots"></div>
+      </div>
+
+      <div class="container hero-inner">
+
+        <!-- Headline -->
+        <h1 class="hero-title">
+          Combine
+          <span class="hero-highlight">
+            <span class="hero-highlight-word">fine</span>
+          </span>
+          images
+        </h1>
+
+        <h2 class="hero-subtitle">To represent a product</h2>
+
+          <!-- collage -->
+          <div class="hero-collage" aria-label="Image collage">
+            <p class="hero-copy hero-copy-left">
+              Use mixed grid with imagery, replace with your own photos and descriptions
+            </p>
+
+            <!-- Left image -->
+            <div class="hero-card">
+                <img class="hero-card-img" src="assets/images/hero-left-card.png" alt="Colorful abstract design">
+
+              <div class="hero-card-overlay">
+                <p class="hero-card-title">We aimed to deliver HQ templates for Figma</p>
+                <p class="hero-card-meta">Used by 123 people</p>
+              </div>
+            </div>
+
+            <a class="btn btn--primary btn--pill btn-learn-more" href="#">Learn more</a>
+
+            <!-- Big video image -->
+            <div class="tile tile-video">
+              <img src="assets/images/tile-video.png" alt="Presentation in a meeting">
+              <figcaption class="tile-caption">Consider it done!</figcaption>
+            </div>
+
+            <p class="hero-copy hero-copy-right">
+                This is multipurpose grid, it fits for portfolio, services or agency web site
+            </p>
+
+            <!-- A block -->
+            <figure class="tile tile-a">
+              <img src="assets/images/tile-a.png" alt="Letter A block">
+            </figure>
+
+            <!-- Shoe block -->
+            <figure class="tile tile-shoe">
+              <img src="assets/images/tile-shoe.jpg" alt="Blue sneaker">
+            </figure>
+
+            <!-- Orange book -->
+            <figure class="tile tile-book">
+              <img src="assets/images/tile-book.png" alt="Design book on a desk">
+            </figure>
+
+            <!-- Big portrait -->
+            <figure class="tile tile-portrait">
+              <img src="assets/images/tile-portrait.png" alt="Portrait photo">
+              <figcaption class="tile-caption-up">See my goal?</figcaption>
+            </figure>
+
+            <!-- Window block -->
+            <figure class="tile tile-window">
+              <img src="assets/images/tile-window.png" alt="Modern window facade">
+            </figure>
+
+
+      </div>
+    </div>
+    </section>
+
+    <!-- ===================== SECTION: Delivering good designs ===================== -->
+    <section class="features" id="what">
+      <div class="container">
+        <h3 class="section-title">Delivering good designs since 1954 🚚💨</h3>
+        <p class="section-lead">
+          We’re the first multi-purpose design kit solutions for businesses. We help you bridge gaps
+          between your layouts, templates and developers to empower all involved.
+        </p>
+
+        <!-- 4 icon cards-->
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon-wrap feature-icon-wrap--pink" aria-hidden="true">
+              <img src="assets/icons/icon-phone-call.svg" alt="phone">
+            </div>
+            <h4 class="feature-title">Support</h4>
+            <p class="feature-text">Delivering faster and more personalized support with shared screens and cool design systems for Figma</p>
+            <a class="btn btn--ghost btn--sm" href="#">Learn more</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap feature-icon-wrap--blue" aria-hidden="true">
+              <img src="assets/icons/icon-pie-chart.svg" alt="chart">
+            </div>
+            <h4 class="feature-title">Sales growth</h4>
+            <p class="feature-text">Identify qualified customers with easy-to-use live chat messaging and AI-based sales bot</p>
+            <a class="btn btn--ghost btn--sm" href="#">Learn more</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap feature-icon-wrap--purple" aria-hidden="true">
+              <img src="assets/icons/icon-zap.svg" alt="zap">
+            </div>
+            <h4 class="feature-title">Components-driven</h4>
+            <p class="feature-text">Delivering faster and more personalized support with shared screens and cool design systems for Figma</p>
+            <a class="btn btn--ghost btn--sm" href="#">Learn more</a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap feature-icon-wrap--green" aria-hidden="true">
+              <img src="assets/icons/icon-thumbs-up.svg" alt="thumbs">
+            </div>
+            <h4 class="feature-title">Swap the icon</h4>
+            <p class="feature-text">You can toggle to any icon within instances and customize outlined stroke to more bolder or lighter</p>
+            <a class="btn btn--ghost btn--sm" href="#">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <p class="footer-title">Follow us</p>
+        <ul class="social-list">
+          <li><a href="#" aria-label="Facebook">Fb</a></li>
+          <li><a href="#" aria-label="LinkedIn">In</a></li>
+          <li><a href="#" aria-label="Instagram">Ig</a></li>
+          <li><a href="#" aria-label="Twitter">X</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-title">Information</p>
+        <ul class="footer-links">
+          <li><a href="#">About Faster app</a></li>
+          <li><a href="#">Get in Touch</a></li>
+          <li><a href="#">Things We Like</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-title">Unproved / Active</p>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col--wide">
+        <p class="footer-title">Follow us</p>
+        <p class="footer-email">hello@fasterapp.com</p>
+
+        <form class="contact-form" action="#" method="post">
+          <label class="sr-only" for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Your name">
+
+          <label class="sr-only" for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="E-mail">
+
+          <label class="sr-only" for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Leave your message!"></textarea>
+
+          <button class="btn btn--primary btn--pill" type="submit">SEND</button>
+        </form>
+
+      </div>
+
+    </div>
+    <!-- Footer bottom: yellow background with copyright and credits -->
+    <div class="footer-bottom">
+      <p class="footer-Copyright">Copyright © 2018 • Jun Company All rights reserved</p>
+      <p class="footer-Made">Made in Setproduct.com One man digital agency</p>
+    </div>
+  </footer>
+   
+</body>
+</html>
